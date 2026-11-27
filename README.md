@@ -10,8 +10,8 @@ On the release page, under **Assets**, pick one:
 
 | File | Use it when |
 |---|---|
-| `PitchPoll-Setup-1.0.0.exe` | Normal install on the event laptop (adds a Desktop and Start-menu shortcut) |
-| `PitchPoll-portable-1.0.0.exe` | No install: run it straight from a USB stick or the Downloads folder |
+| `PitchPoll-Setup-<version>.exe` | Normal install on the event laptop (adds a Desktop and Start-menu shortcut) |
+| `PitchPoll-portable-<version>.exe` | No install: run it straight from a USB stick or the Downloads folder |
 
 Windows 10 or 11, 64-bit.
 
